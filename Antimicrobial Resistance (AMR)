@@ -1,0 +1,219 @@
+# Antimicrobial Resistance (AMR): An Overview for Drug Discovery Research
+
+## 1. Introduction
+
+Antimicrobial Resistance (AMR) is one of the most serious global health threats of the 21st century. AMR occurs when microorganisms such as bacteria, fungi, viruses, and parasites evolve mechanisms that enable them to survive exposure to antimicrobial drugs that were previously effective.
+
+Among these microorganisms, **bacterial resistance to antibiotics** is the most critical problem affecting modern medicine. The emergence of resistant pathogens leads to treatment failures, prolonged illness, increased mortality, and higher healthcare costs.
+
+According to the World Health Organization (WHO), antimicrobial resistance threatens the effective prevention and treatment of infections caused by resistant pathogens.
+
+
+## 2. Major Microorganisms Developing Antibiotic Resistance
+
+Several bacterial species have evolved resistance to multiple classes of antibiotics. The most clinically important resistant pathogens are collectively known as the **ESKAPE pathogens**, which are capable of “escaping” the effects of antimicrobial drugs.
+
+### Major Resistant Bacteria
+
+* *Staphylococcus aureus* (MRSA – Methicillin Resistant)
+* *Enterococcus faecium* (VRE – Vancomycin Resistant)
+* *Klebsiella pneumoniae* (Carbapenem Resistant)
+* *Acinetobacter baumannii* (Multidrug Resistant)
+* *Pseudomonas aeruginosa* (Multidrug Resistant)
+* *Enterobacter cloacae* complex
+
+These organisms are responsible for a large proportion of hospital-acquired infections worldwide.
+
+## 3. WHO Priority Pathogen List
+
+The World Health Organization classifies antibiotic-resistant bacteria into **three priority levels** based on the urgency for new drug development.
+
+### Critical Priority Pathogens
+
+These bacteria pose the highest threat to public health due to their resistance to last-line antibiotics.
+
+Species:
+
+* *Acinetobacter baumannii* (Carbapenem-resistant)
+* *Pseudomonas aeruginosa* (Carbapenem-resistant)
+* *Klebsiella pneumoniae* and other Enterobacteriaceae (Carbapenem-resistant and ESBL-producing)
+
+Common Antibiotic Resistance:
+
+* Carbapenems
+* Cephalosporins
+* Fluoroquinolones
+
+### High Priority Pathogens
+
+Species:
+
+* *Enterococcus faecium* (Vancomycin-resistant)
+* *Staphylococcus aureus* (Methicillin-resistant and Vancomycin-intermediate)
+* *Helicobacter pylori* (Clarithromycin-resistant)
+* *Campylobacter spp.* (Fluoroquinolone-resistant)
+* *Salmonella spp.* (Fluoroquinolone-resistant)
+* *Neisseria gonorrhoeae* (Cephalosporin-resistant)
+
+Common Antibiotic Resistance:
+
+* Vancomycin
+* Methicillin
+* Fluoroquinolones
+* Macrolides
+* Cephalosporins
+
+### Medium Priority Pathogens
+
+Species:
+
+* *Streptococcus pneumoniae*
+* *Haemophilus influenzae*
+* *Shigella spp.*
+
+Common Resistance:
+
+* Penicillin
+* Macrolides
+* Fluoroquinolones
+
+## 4. Antibiotic Classes Frequently Affected by Resistance
+
+Several antibiotic classes are increasingly losing effectiveness due to resistance development.
+
+Major antibiotic classes affected include:
+
+* β-lactams (Penicillins, Cephalosporins, Carbapenems)
+* Fluoroquinolones
+* Aminoglycosides
+* Macrolides
+* Glycopeptides
+* Tetracyclines
+
+Some resistant pathogens are now classified as **multidrug resistant (MDR), extensively drug resistant (XDR), or pan-drug resistant (PDR).**
+
+
+## 5. Common Mechanisms of Antimicrobial Resistance
+
+Bacteria develop resistance through multiple biochemical and genetic mechanisms.
+
+### 1. Enzymatic Drug Inactivation
+
+Bacteria produce enzymes that degrade or modify antibiotics.
+
+Examples:
+
+* β-lactamases
+* Carbapenemases
+* Aminoglycoside modifying enzymes
+
+### 2. Target Modification
+
+Mutations or acquired genes alter the antibiotic target so the drug can no longer bind effectively.
+
+Examples:
+
+* PBP2a in MRSA
+* Ribosomal mutations
+* DNA gyrase mutations
+
+### 3. Efflux Pumps
+
+Efflux pumps actively transport antibiotics out of the bacterial cell, reducing intracellular drug concentration.
+
+Examples:
+
+* AcrAB-TolC system
+* MexAB-OprM pump in *Pseudomonas aeruginosa*
+
+### 4. Reduced Membrane Permeability
+
+Changes in membrane proteins (porins) decrease antibiotic entry into the bacterial cell.
+
+Common in:
+
+* Gram-negative bacteria
+
+### 5. Biofilm Formation
+
+Bacteria form protective biofilms that shield them from antibiotics and immune responses.
+
+Biofilms are commonly seen in:
+
+* *Pseudomonas aeruginosa*
+* *Staphylococcus aureus*
+
+## 6. Major Databases for Antimicrobial Resistance Research
+
+Several specialized databases provide genomic, molecular, and surveillance data related to antimicrobial resistance.
+
+### CARD – Comprehensive Antibiotic Resistance Database
+
+https://card.mcmaster.ca
+
+Provides curated information on resistance genes, resistance mechanisms, and antimicrobial compounds.
+
+### ResFinder
+
+https://cge.food.dtu.dk/services/ResFinder
+
+Used for identifying antimicrobial resistance genes from bacterial genome sequences.
+
+
+### PATRIC (Pathosystems Resource Integration Center)
+
+https://www.patricbrc.org
+
+Contains bacterial genomes, resistance genes, and pathogen-related data.
+
+
+### NCBI Pathogen Detection Database
+
+https://www.ncbi.nlm.nih.gov/pathogens
+
+Tracks pathogen outbreaks and antimicrobial resistance genes using genomic surveillance.
+
+
+### MEGARes Database
+
+https://megares.meglab.org
+
+A curated database of antimicrobial resistance genes designed for high-throughput sequencing analysis.
+
+
+### ARG-ANNOT
+
+http://en.mediterranee-infection.com/article.php?laref=283&titre=arg-annot
+
+A specialized database for annotation of antibiotic resistance genes.
+
+
+### BacMet Database
+
+http://bacmet.biomedicine.gu.se
+
+Database of resistance genes for antibacterial metals and biocides.
+
+
+## 7. Importance of AMR Research in Drug Discovery
+
+The rapid emergence of antibiotic resistance highlights the urgent need for:
+
+* Identification of novel drug targets
+* Development of new antibiotics
+* Drug repurposing strategies
+* Combination therapies
+* AI-assisted drug discovery
+
+Computational approaches such as **bioinformatics, molecular docking, machine learning, and structural biology** play a crucial role in accelerating antimicrobial drug discovery.
+
+
+## 8. Conclusion
+
+Antimicrobial resistance represents a major challenge for global healthcare systems. Understanding resistant pathogens, resistance mechanisms, and available genomic data is essential for the discovery of next-generation antibiotics.
+
+Integrating computational methods with biological data can accelerate the development of effective antimicrobial agents and help combat the growing AMR crisis.
+
+## Keywords
+
+Antimicrobial Resistance, AMR, Antibiotic Resistance, Drug Discovery, Multidrug Resistant Bacteria, Bioinformatics, Computational Drug Design
